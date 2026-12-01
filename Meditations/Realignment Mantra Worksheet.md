@@ -38,25 +38,45 @@ Focus attention and energy back on the heart and repeat:
 
 Tune into the frequency of gratitude. Support it with breathwork, or by placing your hands over your chest.
 
-Then focus on the third eye, the mind area, and repeat:
+<div align="center">
+  <img src="https://github.com/florebens/worksheets/blob/6e1b02e7ca6eede4fd1a0ecd4a5153d60ec79d35/Meditations/imgs/heart.png">
+</div>
+
+--- 
+Next, shift your focus on the third eye, the mind area, and repeat:
 
 **I AM CALM**
 
 Tune into serenity: no thoughts, no frantic ego, no lower mind activities, no 3D experience. There is just stillness, an active void.
 
+<div align="center">
+  <img src="https://github.com/florebens/worksheets/blob/6e1b02e7ca6eede4fd1a0ecd4a5153d60ec79d35/Meditations/imgs/mind.png">
+</div>
+
+---
 Then shift your attention to the root and repeat:
 
 **I AM SAFE**
 
 Feel your connection to the Earth, the elements, and the organic matter. Remember that you are allowed here, welcome, supported, and protected. It is your birthright to exist in this realm.
 
+<div align="center">
+  <img src="https://github.com/florebens/worksheets/blob/6e1b02e7ca6eede4fd1a0ecd4a5153d60ec79d35/Meditations/imgs/root.png">
+</div>
+
+---
 Finally, connect to the solar plexus and repeat:
 
 **I AM IN CONTROL**
 
 Regain your autonomy and self-possession. You are a capable, fully functioning adult with more than enough tools, wisdom, and energy to navigate the world. Your life is yours to decide.
 
-Now repeat the sequence, shifting your attention and tuning into each one as you repeat the mantra:
+<div align="center">
+  <img src="https://github.com/florebens/worksheets/blob/6e1b02e7ca6eede4fd1a0ecd4a5153d60ec79d35/Meditations/imgs/plexus.png">
+</div> 
+---
+
+Now repeat the full sequence, shifting your attention and tuning into each one as you repeat the mantra:
 
 **I AM GRATEFUL**
 
@@ -68,7 +88,13 @@ Now repeat the sequence, shifting your attention and tuning into each one as you
 
 Then, throughout the day, repeat the mantra for five minutes, three times a day.
 
-## Journal & Aftercare&#32;
+<div align="center">
+  <img src="https://github.com/florebens/worksheets/blob/6e1b02e7ca6eede4fd1a0ecd4a5153d60ec79d35/Meditations/imgs/realignment.png">
+</div>
+
+---
+
+## Journal & Aftercare
 
 What sensations, emotions, downloads, and reflections did this exercise bring up?
 
@@ -76,12 +102,12 @@ Can you recognize which part or version of yourself owns each of those different
 
 What would your Higher Self like to say or offer to each of them?
 
-You can make an altar and an offering to each of those versions, honoring and thanking them and showing them love.&#32;
+You can make an altar and an offering to each of those versions, honoring and thanking them and showing them love.
 
-You can write a letter or a poem.&#32;
+You can write a letter or a poem.
 
-You can take it up to God, the ancestors, your angels, or Mother Earth and the elements.&#32;
+You can take it up to God, the ancestors, your angels, or Mother Earth and the elements.
 
-Light a candle.&#32;
+Light a candle.
 
 Sleep.
